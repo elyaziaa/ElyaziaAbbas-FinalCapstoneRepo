@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/the_two_sneaky_numbers_of_digitville/gpt4o/gpt4o_the_two_sneaky_numbers_of_digitville_20250922_012651.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/the_two_sneaky_numbers_of_digitville/gpt35turbo/gpt35turbo_the_two_sneaky_numbers_of_digitville_20250922_012652.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 10,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

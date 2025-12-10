@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/minimum_operations_to_equalize_binary_string/gpt4o/gpt4o_minimum_operations_to_equalize_binary_string_20250922_002127.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 12,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/minimum_operations_to_equalize_binary_string/gpt35turbo/gpt35turbo_minimum_operations_to_equalize_binary_string_20250922_002128.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

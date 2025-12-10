@@ -1,0 +1,98 @@
+### Energy-Efficient Code Optimization Task (GPT3.5 version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/check_divisibility_by_digit_sum_and_product copy/gpt35turbo/gpt35turbo_check_divisibility_by_digit_sum_and_product_20250922_011722.py`
+
+Your task:
+- Make the code as **energy efficient as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def checkDivisibility(self, n: int):
+        digit_sum = sum(int(d) for d in str(n))
+        digit_product = 1
+        for d in str(n):
+            digit_product *= int(d)
+        
+        total = digit_sum + digit_product
+        
+        return n % total == 0
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Check Divisibility by Digit Sum and Product**
+
+You are given a positive integer `n`. Determine whether `n` is divisible by the **sum** of the following two values:
+
+* The **digit sum** of `n` (the sum of its digits).
+* The **digit** **product** of `n` (the product of its digits).
+
+Return `true` if `n` is divisible by this sum; otherwise, return `false`.
+
+**Example 1:**
+
+**Input:** n = 99
+
+**Output:** true
+
+**Explanation:**
+
+Since 99 is divisible by the sum (9 + 9 = 18) plus product (9 \* 9 = 81) of its digits (total 99), the output is true.
+
+**Example 2:**
+
+**Input:** n = 23
+
+**Output:** false
+
+**Explanation:**
+
+Since 23 is not divisible by the sum (2 + 3 = 5) plus product (2 \* 3 = 6) of its digits (total 11), the output is false.
+
+**Constraints:**
+
+* `1 ≤ n ≤ 10^6`
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def checkDivisibility(self, n):
+        """
+        :type n: int
+        :rtype: bool
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

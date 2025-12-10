@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/count_the_number_of_arrays_with_k_matching_adjacent_elements/gpt4o/gpt4o_count_the_number_of_arrays_with_k_matching_adjacent_elements_20250922_004913.py",
+    "cyclomatic_complexity": {
+      "average": 2.6666666666666665,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 20,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/count_the_number_of_arrays_with_k_matching_adjacent_elements/gpt35turbo/gpt35turbo_count_the_number_of_arrays_with_k_matching_adjacent_elements_20250922_004915.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  }
+}

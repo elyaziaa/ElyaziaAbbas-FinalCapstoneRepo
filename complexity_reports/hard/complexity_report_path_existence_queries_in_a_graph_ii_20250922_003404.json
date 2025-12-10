@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/path_existence_queries_in_a_graph_ii/gpt4o/gpt4o_path_existence_queries_in_a_graph_ii_20250922_003402.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 28,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 9
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/path_existence_queries_in_a_graph_ii/gpt35turbo/gpt35turbo_path_existence_queries_in_a_graph_ii_20250922_003404.py",
+    "cyclomatic_complexity": {
+      "average": 3.6666666666666665,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 33,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 10
+    }
+  }
+}

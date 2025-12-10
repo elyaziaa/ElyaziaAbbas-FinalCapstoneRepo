@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/frequencies_of_shortest_supersequences/gpt4o/gpt4o_frequencies_of_shortest_supersequences_20250922_004630.py",
+    "cyclomatic_complexity": {
+      "average": 3.25,
+      "maximum": 13,
+      "total": 13
+    },
+    "lines_of_code": 32,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 12
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/frequencies_of_shortest_supersequences/gpt35turbo/gpt35turbo_frequencies_of_shortest_supersequences_20250922_004632.py",
+    "cyclomatic_complexity": {
+      "average": 1.75,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 25,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 6
+    }
+  }
+}

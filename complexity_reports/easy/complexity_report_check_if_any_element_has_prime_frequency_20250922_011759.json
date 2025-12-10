@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/check_if_any_element_has_prime_frequency/gpt4o/gpt4o_check_if_any_element_has_prime_frequency_20250922_011758.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 9
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/check_if_any_element_has_prime_frequency/gpt35turbo/gpt35turbo_check_if_any_element_has_prime_frequency_20250922_011759.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 19,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 7
+    }
+  }
+}

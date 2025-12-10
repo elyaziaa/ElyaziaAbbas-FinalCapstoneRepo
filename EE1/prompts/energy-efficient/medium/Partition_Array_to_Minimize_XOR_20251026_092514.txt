@@ -1,0 +1,116 @@
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Partition Array to Minimize XOR**
+
+<p>You are given an integer array <code>nums</code> and an integer <code>k</code>.</p>
+
+<p>Your task is to partition <code>nums</code> into <code>k</code><strong> </strong>non-empty <strong><span data-keyword="subarray-nonempty">subarrays</span></strong>. For each subarray, compute the bitwise <strong>XOR</strong> of all its elements.</p>
+
+<p>Return the <strong>minimum</strong> possible value of the <strong>maximum XOR</strong> among these <code>k</code> subarrays.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [1,2,3], k = 2</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">1</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The optimal partition is <code>[1]</code> and <code>[2, 3]</code>.</p>
+
+<ul>
+	<li>XOR of the first subarray is <code>1</code>.</li>
+	<li>XOR of the second subarray is <code>2 XOR 3 = 1</code>.</li>
+</ul>
+
+<p>The maximum XOR among the subarrays is 1, which is the minimum possible.</p>
+</div>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [2,3,3,2], k = 3</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">2</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The optimal partition is <code>[2]</code>, <code>[3, 3]</code>, and <code>[2]</code>.</p>
+
+<ul>
+	<li>XOR of the first subarray is <code>2</code>.</li>
+	<li>XOR of the second subarray is <code>3 XOR 3 = 0</code>.</li>
+	<li>XOR of the third subarray is <code>2</code>.</li>
+</ul>
+
+<p>The maximum XOR among the subarrays is 2, which is the minimum possible.</p>
+</div>
+
+<p><strong class="example">Example 3:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [1,1,2,3,1], k = 2</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">0</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The optimal partition is <code>[1, 1]</code> and <code>[2, 3, 1]</code>.</p>
+
+<ul>
+	<li>XOR of the first subarray is <code>1 XOR 1 = 0</code>.</li>
+	<li>XOR of the second subarray is <code>2 XOR 3 XOR 1 = 0</code>.</li>
+</ul>
+
+<p>The maximum XOR among the subarrays is 0, which is the minimum possible.</p>
+</div>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 250</code></li>
+	<li><code>1 &lt;= nums[i] &lt;= 10<sup>9</sup></code></li>
+	<li><code>1 &lt;= k &lt;= n</code></li>
+</ul>
+
+
+
+
+
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def solve(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

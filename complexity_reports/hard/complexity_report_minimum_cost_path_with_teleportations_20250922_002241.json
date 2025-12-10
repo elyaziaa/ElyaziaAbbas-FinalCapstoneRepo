@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/minimum_cost_path_with_teleportations/gpt4o/gpt4o_minimum_cost_path_with_teleportations_20250922_002239.py",
+    "cyclomatic_complexity": {
+      "average": 14.0,
+      "maximum": 14,
+      "total": 14
+    },
+    "lines_of_code": 25,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 13
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/minimum_cost_path_with_teleportations/gpt35turbo/gpt35turbo_minimum_cost_path_with_teleportations_20250922_002241.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 15,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  }
+}

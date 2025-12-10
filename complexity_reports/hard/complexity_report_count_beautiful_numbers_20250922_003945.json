@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/count_beautiful_numbers/gpt4o/gpt4o_count_beautiful_numbers_20250922_003944.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 14,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/count_beautiful_numbers/gpt35turbo/gpt35turbo_count_beautiful_numbers_20250922_003945.py",
+    "cyclomatic_complexity": {
+      "average": 2.5,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 14,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 4
+    }
+  }
+}

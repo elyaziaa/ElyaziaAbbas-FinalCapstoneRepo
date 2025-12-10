@@ -1,0 +1,103 @@
+{
+  "acceptance_rate": 0.2881003857730298,
+  "category": "Algorithms",
+  "code_snippets": [
+    {
+      "code": "class Solution {\npublic:\n    int maxSubstrings(string word) {\n        \n    }\n};",
+      "lang": "cpp"
+    },
+    {
+      "code": "class Solution {\n    public int maxSubstrings(String word) {\n        \n    }\n}",
+      "lang": "java"
+    },
+    {
+      "code": "class Solution(object):\n    def maxSubstrings(self, word):\n        \"\"\"\n        :type word: str\n        :rtype: int\n        \"\"\"\n        ",
+      "lang": "python"
+    },
+    {
+      "code": "class Solution:\n    def maxSubstrings(self, word: str) -> int:\n        ",
+      "lang": "python3"
+    },
+    {
+      "code": "int maxSubstrings(char* word) {\n    \n}",
+      "lang": "c"
+    },
+    {
+      "code": "public class Solution {\n    public int MaxSubstrings(string word) {\n        \n    }\n}",
+      "lang": "csharp"
+    },
+    {
+      "code": "/**\n * @param {string} word\n * @return {number}\n */\nvar maxSubstrings = function(word) {\n    \n};",
+      "lang": "javascript"
+    },
+    {
+      "code": "function maxSubstrings(word: string): number {\n    \n};",
+      "lang": "typescript"
+    },
+    {
+      "code": "class Solution {\n\n    /**\n     * @param String $word\n     * @return Integer\n     */\n    function maxSubstrings($word) {\n        \n    }\n}",
+      "lang": "php"
+    },
+    {
+      "code": "class Solution {\n    func maxSubstrings(_ word: String) -> Int {\n        \n    }\n}",
+      "lang": "swift"
+    },
+    {
+      "code": "class Solution {\n    fun maxSubstrings(word: String): Int {\n        \n    }\n}",
+      "lang": "kotlin"
+    },
+    {
+      "code": "class Solution {\n  int maxSubstrings(String word) {\n    \n  }\n}",
+      "lang": "dart"
+    },
+    {
+      "code": "func maxSubstrings(word string) int {\n    \n}",
+      "lang": "golang"
+    },
+    {
+      "code": "# @param {String} word\n# @return {Integer}\ndef max_substrings(word)\n    \nend",
+      "lang": "ruby"
+    },
+    {
+      "code": "object Solution {\n    def maxSubstrings(word: String): Int = {\n        \n    }\n}",
+      "lang": "scala"
+    },
+    {
+      "code": "impl Solution {\n    pub fn max_substrings(word: String) -> i32 {\n        \n    }\n}",
+      "lang": "rust"
+    },
+    {
+      "code": "(define/contract (max-substrings word)\n  (-> string? exact-integer?)\n  )",
+      "lang": "racket"
+    },
+    {
+      "code": "-spec max_substrings(Word :: unicode:unicode_binary()) -> integer().\nmax_substrings(Word) ->\n  .",
+      "lang": "erlang"
+    },
+    {
+      "code": "defmodule Solution do\n  @spec max_substrings(word :: String.t) :: integer\n  def max_substrings(word) do\n    \n  end\nend",
+      "lang": "elixir"
+    }
+  ],
+  "content": "<p>You are given a string <code>word</code>.</p>\n\n<p>Return the <strong>maximum</strong> number of non-intersecting <strong><span data-keyword=\"substring-nonempty\">substrings</span></strong> of word that are at <strong>least</strong> four characters long and start and end with the same letter.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">word = &quot;abcdeafdef&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">2</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The two substrings are <code>&quot;abcdea&quot;</code> and <code>&quot;fdef&quot;</code>.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">word = &quot;bcdaaaab&quot;</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The only substring is <code>&quot;aaaa&quot;</code>. Note that we cannot <strong>also</strong> choose <code>&quot;bcdaaaab&quot;</code> since it intersects with the other substring.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= word.length &lt;= 2 * 10<sup>5</sup></code></li>\n\t<li><code>word</code> consists only of lowercase English letters.</li>\n</ul>\n",
+  "created_at_approx": "2025-05-24 00:00:00",
+  "difficulty": "Medium",
+  "dislikes": 3,
+  "example_test_cases": "\"abcdeafdef\"\n\"bcdaaaab\"",
+  "frontend_id": "3557",
+  "id": "3857",
+  "is_paid_only": false,
+  "likes": 60,
+  "title": "Find Maximum Number of Non Intersecting Substrings",
+  "title_slug": "find-maximum-number-of-non-intersecting-substrings",
+  "topic_tags": [
+    "Hash Table",
+    "String",
+    "Dynamic Programming",
+    "Greedy"
+  ],
+  "total_accepted": 13592,
+  "total_submissions": 47178,
+  "url": "https://leetcode.com/problems/find-maximum-number-of-non-intersecting-substrings/",
+  "python3_code": "class Solution:\n    def maxSubstrings(self, word: str):"
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/minimum_cost_good_caption/gpt4o/gpt4o_minimum_cost_good_caption_20250922_004616.py",
+    "cyclomatic_complexity": {
+      "average": 16.0,
+      "maximum": 16,
+      "total": 16
+    },
+    "lines_of_code": 28,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 15
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/minimum_cost_good_caption/gpt35turbo/gpt35turbo_minimum_cost_good_caption_20250922_004618.py",
+    "cyclomatic_complexity": {
+      "average": 2.75,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 27,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 10
+    }
+  }
+}

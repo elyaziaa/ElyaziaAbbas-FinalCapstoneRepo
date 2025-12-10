@@ -1,0 +1,103 @@
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Minimum Increments for Target Multiples in an Array**
+
+<p>You are given two arrays, <code>nums</code> and <code>target</code>.</p>
+
+<p>In a single operation, you may increment any element of <code>nums</code> by 1.</p>
+
+<p>Return <strong>the minimum number</strong> of operations required so that each element in <code>target</code> has <strong>at least</strong> one multiple in <code>nums</code>.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [1,2,3], target = [4]</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">1</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The minimum number of operations required to satisfy the condition is 1.</p>
+
+<ul>
+	<li>Increment 3 to 4 with just one operation, making 4 a multiple of itself.</li>
+</ul>
+</div>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [8,4], target = [10,5]</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">2</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The minimum number of operations required to satisfy the condition is 2.</p>
+
+<ul>
+	<li>Increment 8 to 10 with 2 operations, making 10 a multiple of both 5 and 10.</li>
+</ul>
+</div>
+
+<p><strong class="example">Example 3:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">nums = [7,9,10], target = [7]</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">0</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>Target 7 already has a multiple in nums, so no additional operations are needed.</p>
+</div>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= nums.length &lt;= 5 * 10<sup>4</sup></code></li>
+	<li><code>1 &lt;= target.length &lt;= 4</code></li>
+	<li><code>target.length &lt;= nums.length</code></li>
+	<li><code>1 &lt;= nums[i], target[i] &lt;= 10<sup>4</sup></code></li>
+</ul>
+
+
+
+
+
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def solve(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/count_substrings_divisible_by_last_digit/gpt4o/gpt4o_count_substrings_divisible_by_last_digit_20250922_004445.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 14,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/count_substrings_divisible_by_last_digit/gpt35turbo/gpt35turbo_count_substrings_divisible_by_last_digit_20250922_004446.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 8,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

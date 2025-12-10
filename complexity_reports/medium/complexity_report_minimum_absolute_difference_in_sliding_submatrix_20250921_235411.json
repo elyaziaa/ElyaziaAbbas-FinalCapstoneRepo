@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/minimum_absolute_difference_in_sliding_submatrix/gpt4o/gpt4o_minimum_absolute_difference_in_sliding_submatrix_20250921_235409.py",
+    "cyclomatic_complexity": {
+      "average": 7.0,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 16,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 6
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/minimum_absolute_difference_in_sliding_submatrix/gpt35turbo/gpt35turbo_minimum_absolute_difference_in_sliding_submatrix_20250921_235411.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  }
+}

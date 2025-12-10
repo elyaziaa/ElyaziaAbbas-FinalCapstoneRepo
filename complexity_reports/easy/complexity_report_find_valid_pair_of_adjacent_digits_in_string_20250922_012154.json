@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/find_valid_pair_of_adjacent_digits_in_string/gpt4o/gpt4o_find_valid_pair_of_adjacent_digits_in_string_20250922_012153.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/find_valid_pair_of_adjacent_digits_in_string/gpt35turbo/gpt35turbo_find_valid_pair_of_adjacent_digits_in_string_20250922_012154.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 6,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

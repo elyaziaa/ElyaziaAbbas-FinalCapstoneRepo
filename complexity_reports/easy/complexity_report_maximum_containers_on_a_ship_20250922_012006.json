@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/maximum_containers_on_a_ship/gpt4o/gpt4o_maximum_containers_on_a_ship_20250922_012005.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 5,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/maximum_containers_on_a_ship/gpt35turbo/gpt35turbo_maximum_containers_on_a_ship_20250922_012006.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 4,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

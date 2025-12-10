@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/count_covered_buildings/gpt4o/gpt4o_count_covered_buildings_20250921_235738.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/count_covered_buildings/gpt35turbo/gpt35turbo_count_covered_buildings_20250921_235739.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 7,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

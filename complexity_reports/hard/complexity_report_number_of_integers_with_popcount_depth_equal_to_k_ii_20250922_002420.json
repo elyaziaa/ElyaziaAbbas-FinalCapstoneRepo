@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/number_of_integers_with_popcount_depth_equal_to_k_ii/gpt4o/gpt4o_number_of_integers_with_popcount_depth_equal_to_k_ii_20250922_002419.py",
+    "cyclomatic_complexity": {
+      "average": 2.6666666666666665,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/number_of_integers_with_popcount_depth_equal_to_k_ii/gpt35turbo/gpt35turbo_number_of_integers_with_popcount_depth_equal_to_k_ii_20250922_002420.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 4,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

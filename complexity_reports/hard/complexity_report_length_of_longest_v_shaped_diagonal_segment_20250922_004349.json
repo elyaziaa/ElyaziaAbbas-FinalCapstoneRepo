@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/length_of_longest_v_shaped_diagonal_segment/gpt4o/gpt4o_length_of_longest_v_shaped_diagonal_segment_20250922_004347.py",
+    "cyclomatic_complexity": {
+      "average": 3.6666666666666665,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 29,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 10
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/length_of_longest_v_shaped_diagonal_segment/gpt35turbo/gpt35turbo_length_of_longest_v_shaped_diagonal_segment_20250922_004349.py",
+    "cyclomatic_complexity": {
+      "average": 5.5,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 27,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 10
+    }
+  }
+}

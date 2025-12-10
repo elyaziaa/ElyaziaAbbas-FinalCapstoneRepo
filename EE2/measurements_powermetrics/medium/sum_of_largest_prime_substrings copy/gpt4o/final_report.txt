@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt4o_sum_of_largest_prime_substrings_20250921_235535.py
+Generated: 2025-10-21T15:35:51.586276
+
+Simple → Time=2e-06s | Power=0W | Energy=0.0J
+Medium → Time=0.000225s | Power=0W | Energy=0.0J
+Hard → Time=0s | Power=0W | Energy=0J
+
+Overall Mean Energy: 0.0 J
+✅ All difficulty summaries aggregated successfully.

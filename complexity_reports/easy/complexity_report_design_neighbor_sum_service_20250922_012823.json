@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/design_neighbor_sum_service/gpt4o/gpt4o_design_neighbor_sum_service_20250922_012821.py",
+    "cyclomatic_complexity": {
+      "average": 3.6666666666666665,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 29,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 10
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/design_neighbor_sum_service/gpt35turbo/gpt35turbo_design_neighbor_sum_service_20250922_012823.py",
+    "cyclomatic_complexity": {
+      "average": 2.3333333333333335,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 6
+    }
+  }
+}

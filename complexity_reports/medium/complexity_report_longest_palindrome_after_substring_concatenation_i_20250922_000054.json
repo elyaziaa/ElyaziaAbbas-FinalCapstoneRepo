@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/longest_palindrome_after_substring_concatenation_i/gpt4o/gpt4o_longest_palindrome_after_substring_concatenation_i_20250922_000053.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/longest_palindrome_after_substring_concatenation_i/gpt35turbo/gpt35turbo_longest_palindrome_after_substring_concatenation_i_20250922_000054.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 3
+    }
+  }
+}

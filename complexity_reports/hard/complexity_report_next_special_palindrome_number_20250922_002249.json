@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/next_special_palindrome_number/gpt4o/gpt4o_next_special_palindrome_number_20250922_002247.py",
+    "cyclomatic_complexity": {
+      "average": 3.5,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 6
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/next_special_palindrome_number/gpt35turbo/gpt35turbo_next_special_palindrome_number_20250922_002249.py",
+    "cyclomatic_complexity": {
+      "average": 3.5,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 6
+    }
+  }
+}

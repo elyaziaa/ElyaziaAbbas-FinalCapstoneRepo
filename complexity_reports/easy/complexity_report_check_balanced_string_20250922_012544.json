@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/check_balanced_string/gpt4o/gpt4o_check_balanced_string_20250922_012541.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 10,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/check_balanced_string/gpt35turbo/gpt35turbo_check_balanced_string_20250922_012544.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 5,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/longest_common_prefix_of_k_strings_after_removal/gpt4o/gpt4o_longest_common_prefix_of_k_strings_after_removal_20250922_004021.py",
+    "cyclomatic_complexity": {
+      "average": 6.5,
+      "maximum": 13,
+      "total": 13
+    },
+    "lines_of_code": 38,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 12
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/longest_common_prefix_of_k_strings_after_removal/gpt35turbo/gpt35turbo_longest_common_prefix_of_k_strings_after_removal_20250922_004022.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 19,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 7
+    }
+  }
+}

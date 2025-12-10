@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/equal_sum_grid_partition_i/gpt4o/gpt4o_equal_sum_grid_partition_i_20250921_235626.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 15,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/equal_sum_grid_partition_i/gpt35turbo/gpt35turbo_equal_sum_grid_partition_i_20250921_235628.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 19,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  }
+}

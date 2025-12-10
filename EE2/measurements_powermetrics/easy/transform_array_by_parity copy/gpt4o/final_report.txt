@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt4o_transform_array_by_parity_20250922_012058.py
+Generated: 2025-10-21T14:18:09.132109
+
+Simple → Time=0.0s | Power=0.238W | Energy=0.0J
+Medium → Time=1e-06s | Power=0.215W | Energy=0.0J
+Hard → Time=0.000592s | Power=0.35W | Energy=0.000207J
+
+Overall Mean Energy: 6.9e-05 J
+✅ All difficulty summaries aggregated successfully.

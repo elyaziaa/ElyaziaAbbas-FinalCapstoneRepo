@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/minimum_increments_to_equalize_leaf_paths/gpt4o/gpt4o_minimum_increments_to_equalize_leaf_paths_20250921_235029.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/minimum_increments_to_equalize_leaf_paths/gpt35turbo/gpt35turbo_minimum_increments_to_equalize_leaf_paths_20250921_235031.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 22,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  }
+}

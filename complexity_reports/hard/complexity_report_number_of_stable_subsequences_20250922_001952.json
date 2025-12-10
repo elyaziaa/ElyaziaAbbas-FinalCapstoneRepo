@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/number_of_stable_subsequences/gpt4o/gpt4o_number_of_stable_subsequences_20250922_001951.py",
+    "cyclomatic_complexity": {
+      "average": 12.0,
+      "maximum": 12,
+      "total": 12
+    },
+    "lines_of_code": 22,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 11
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/number_of_stable_subsequences/gpt35turbo/gpt35turbo_number_of_stable_subsequences_20250922_001952.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 2,
+      "total": 2
+    },
+    "lines_of_code": 12,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 1
+    }
+  }
+}

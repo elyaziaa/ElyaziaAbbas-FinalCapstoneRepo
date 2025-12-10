@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/maximum_profit_from_valid_topological_order_in_dag/gpt4o/gpt4o_maximum_profit_from_valid_topological_order_in_dag_20250922_003437.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 25,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/maximum_profit_from_valid_topological_order_in_dag/gpt35turbo/gpt35turbo_maximum_profit_from_valid_topological_order_in_dag_20250922_003438.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  }
+}

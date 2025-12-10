@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/number_of_ways_to_assign_edge_weights_i/gpt4o/gpt4o_number_of_ways_to_assign_edge_weights_i_20250921_235520.py",
+    "cyclomatic_complexity": {
+      "average": 13.0,
+      "maximum": 13,
+      "total": 13
+    },
+    "lines_of_code": 41,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 12
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/number_of_ways_to_assign_edge_weights_i/gpt35turbo/gpt35turbo_number_of_ways_to_assign_edge_weights_i_20250921_235522.py",
+    "cyclomatic_complexity": {
+      "average": 4.5,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 8
+    }
+  }
+}

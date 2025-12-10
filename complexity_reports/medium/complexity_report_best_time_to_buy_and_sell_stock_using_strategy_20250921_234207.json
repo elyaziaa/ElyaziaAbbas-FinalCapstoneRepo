@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/best_time_to_buy_and_sell_stock_using_strategy/gpt4o/gpt4o_best_time_to_buy_and_sell_stock_using_strategy_20250921_234206.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/best_time_to_buy_and_sell_stock_using_strategy/gpt35turbo/gpt35turbo_best_time_to_buy_and_sell_stock_using_strategy_20250921_234207.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 2,
+      "total": 2
+    },
+    "lines_of_code": 8,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 1
+    }
+  }
+}

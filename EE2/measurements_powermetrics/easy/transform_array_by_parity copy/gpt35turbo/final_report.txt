@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt35turbo_transform_array_by_parity_20250922_012059.py
+Generated: 2025-10-21T14:19:24.985664
+
+Simple → Time=0.0s | Power=0.311W | Energy=0.0J
+Medium → Time=1e-06s | Power=0.25W | Energy=0.0J
+Hard → Time=0.000599s | Power=0.954W | Energy=0.000571J
+
+Overall Mean Energy: 0.00019 J
+✅ All difficulty summaries aggregated successfully.

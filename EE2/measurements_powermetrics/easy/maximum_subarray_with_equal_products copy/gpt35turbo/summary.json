@@ -1,0 +1,11 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/maximum_subarray_with_equal_products copy/gpt35turbo/gpt35turbo_maximum_subarray_with_equal_products_20250922_012256.py",
+  "difficulty": "easy",
+  "problem": "maximum_subarray_with_equal_products copy",
+  "model": "gpt35turbo",
+  "method": "maxLength",
+  "params": [
+    "nums"
+  ],
+  "timestamp": "2025-10-21T15:10:58.596270"
+}

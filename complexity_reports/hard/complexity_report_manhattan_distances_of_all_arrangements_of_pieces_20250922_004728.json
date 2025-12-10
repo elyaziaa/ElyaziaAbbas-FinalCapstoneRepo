@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/manhattan_distances_of_all_arrangements_of_pieces/gpt4o/gpt4o_manhattan_distances_of_all_arrangements_of_pieces_20250922_004727.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 12,
+      "total": 12
+    },
+    "lines_of_code": 32,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 11
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/manhattan_distances_of_all_arrangements_of_pieces/gpt35turbo/gpt35turbo_manhattan_distances_of_all_arrangements_of_pieces_20250922_004728.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 5
+    }
+  }
+}

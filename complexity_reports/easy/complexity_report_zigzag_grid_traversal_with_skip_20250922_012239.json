@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/zigzag_grid_traversal_with_skip/gpt4o/gpt4o_zigzag_grid_traversal_with_skip_20250922_012238.py",
+    "cyclomatic_complexity": {
+      "average": 7.0,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 6
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/zigzag_grid_traversal_with_skip/gpt35turbo/gpt35turbo_zigzag_grid_traversal_with_skip_20250922_012239.py",
+    "cyclomatic_complexity": {
+      "average": 7.0,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 6
+    }
+  }
+}

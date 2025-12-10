@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/maximum_difference_between_even_and_odd_frequency_i/gpt4o/gpt4o_maximum_difference_between_even_and_odd_frequency_i_20250922_012144.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 12,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/maximum_difference_between_even_and_odd_frequency_i/gpt35turbo/gpt35turbo_maximum_difference_between_even_and_odd_frequency_i_20250922_012145.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 16,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/maximum_total_subarray_value_ii/gpt4o/gpt4o_maximum_total_subarray_value_ii_20250922_001907.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 15,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/maximum_total_subarray_value_ii/gpt35turbo/gpt35turbo_maximum_total_subarray_value_ii_20250922_001909.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  }
+}

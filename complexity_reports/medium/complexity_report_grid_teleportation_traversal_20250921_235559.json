@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/grid_teleportation_traversal/gpt4o/gpt4o_grid_teleportation_traversal_20250921_235557.py",
+    "cyclomatic_complexity": {
+      "average": 16.0,
+      "maximum": 16,
+      "total": 16
+    },
+    "lines_of_code": 29,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 15
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/grid_teleportation_traversal/gpt35turbo/gpt35turbo_grid_teleportation_traversal_20250921_235559.py",
+    "cyclomatic_complexity": {
+      "average": 5.5,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 22,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 10
+    }
+  }
+}

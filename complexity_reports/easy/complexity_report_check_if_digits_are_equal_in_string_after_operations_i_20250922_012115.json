@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/check_if_digits_are_equal_in_string_after_operations_i/gpt4o/gpt4o_check_if_digits_are_equal_in_string_after_operations_i_20250922_012113.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 5,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/check_if_digits_are_equal_in_string_after_operations_i/gpt35turbo/gpt35turbo_check_if_digits_are_equal_in_string_after_operations_i_20250922_012115.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

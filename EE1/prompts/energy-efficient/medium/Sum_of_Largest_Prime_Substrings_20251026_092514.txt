@@ -1,0 +1,87 @@
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Sum of Largest Prime Substrings**
+
+<p data-end="157" data-start="30">Given a string <code>s</code>, find the sum of the <strong>3 largest unique <span data-keyword="prime-number">prime numbers</span></strong> that can be formed using any of its<strong> <span data-keyword="substring">substrings</span></strong>.</p>
+
+<p data-end="269" data-start="166">Return the <strong>sum</strong> of the three largest unique prime numbers that can be formed. If fewer than three exist, return the sum of <strong>all</strong> available primes. If no prime numbers can be formed, return 0.</p>
+
+<p data-end="370" data-is-last-node="" data-is-only-node="" data-start="271"><strong data-end="280" data-start="271">Note:</strong> Each prime number should be counted only <strong>once</strong>, even if it appears in <strong>multiple</strong> substrings. Additionally, when converting a substring to an integer, any leading zeros are ignored.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;12234&quot;</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">1469</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<ul>
+	<li data-end="136" data-start="16">The unique prime numbers formed from the substrings of <code>&quot;12234&quot;</code> are 2, 3, 23, 223, and 1223.</li>
+	<li data-end="226" data-start="137">The 3 largest primes are 1223, 223, and 23. Their sum is 1469.</li>
+</ul>
+</div>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">s = &quot;111&quot;</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">11</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<ul>
+	<li data-end="339" data-start="244">The unique prime number formed from the substrings of <code>&quot;111&quot;</code> is 11.</li>
+	<li data-end="412" data-is-last-node="" data-start="340">Since there is only one prime number, the sum is 11.</li>
+</ul>
+</div>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li data-end="39" data-start="18"><code>1 &lt;= s.length &lt;= 10</code></li>
+	<li data-end="68" data-is-last-node="" data-start="40"><code>s</code> consists of only digits.</li>
+</ul>
+
+
+
+
+
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def solve(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

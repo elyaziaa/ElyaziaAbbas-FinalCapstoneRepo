@@ -1,0 +1,1 @@
+nums = list(range(1, 10001))  # A list of integers from 1 to 10000

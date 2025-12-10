@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt35turbo_bitwise_or_of_even_numbers_in_an_array_20250922_011513.py
+Generated: 2025-10-21T14:16:52.206864
+
+Simple → Time=0.0s | Power=0.216W | Energy=0.0J
+Medium → Time=1e-06s | Power=0.207W | Energy=0.0J
+Hard → Time=0.002662s | Power=0.725W | Energy=0.00193J
+
+Overall Mean Energy: 0.000643 J
+✅ All difficulty summaries aggregated successfully.

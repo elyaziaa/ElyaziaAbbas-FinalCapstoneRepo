@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/subtree_inversion_sum/gpt4o/gpt4o_subtree_inversion_sum_20250922_003300.py",
+    "cyclomatic_complexity": {
+      "average": 3.5,
+      "maximum": 14,
+      "total": 14
+    },
+    "lines_of_code": 41,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 13
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/subtree_inversion_sum/gpt35turbo/gpt35turbo_subtree_inversion_sum_20250922_003302.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  }
+}

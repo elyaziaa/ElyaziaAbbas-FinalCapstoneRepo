@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/partition_array_for_maximum_xor_and_and/gpt4o/gpt4o_partition_array_for_maximum_xor_and_and_20250922_002357.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 26,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 5
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/partition_array_for_maximum_xor_and_and/gpt35turbo/gpt35turbo_partition_array_for_maximum_xor_and_and_20250922_002359.py",
+    "cyclomatic_complexity": {
+      "average": 8.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 25,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 7
+    }
+  }
+}

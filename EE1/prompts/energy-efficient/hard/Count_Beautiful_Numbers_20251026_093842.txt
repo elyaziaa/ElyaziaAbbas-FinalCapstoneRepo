@@ -1,0 +1,78 @@
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Count Beautiful Numbers**
+
+<p data-end="387" data-start="189">You are given two positive integers, <code><font face="monospace">l</font></code> and <code><font face="monospace">r</font></code>. A positive integer is called <strong data-end="276" data-start="263">beautiful</strong> if the product of its digits is divisible by the sum of its digits.</p>
+
+<p data-end="529" data-start="448">Return the count of <strong>beautiful</strong> numbers between <code>l</code> and <code>r</code>, inclusive.</p>
+
+<p>&nbsp;</p>
+<p><strong class="example">Example 1:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">l = 10, r = 20</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">2</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The beautiful numbers in the range are 10 and 20.</p>
+</div>
+
+<p><strong class="example">Example 2:</strong></p>
+
+<div class="example-block">
+<p><strong>Input:</strong> <span class="example-io">l = 1, r = 15</span></p>
+
+<p><strong>Output:</strong> <span class="example-io">10</span></p>
+
+<p><strong>Explanation:</strong></p>
+
+<p>The beautiful numbers in the range are 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.</p>
+</div>
+
+<p>&nbsp;</p>
+<p><strong>Constraints:</strong></p>
+
+<ul>
+	<li><code>1 &lt;= l &lt;= r &lt; 10<sup>9</sup></code></li>
+</ul>
+
+
+
+
+
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def solve(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

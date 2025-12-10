@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/kth_smallest_path_xor_sum/gpt4o/gpt4o_kth_smallest_path_xor_sum_20250922_002755.py",
+    "cyclomatic_complexity": {
+      "average": 2.3333333333333335,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 30,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 6
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/kth_smallest_path_xor_sum/gpt35turbo/gpt35turbo_kth_smallest_path_xor_sum_20250922_002755.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 3,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

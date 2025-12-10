@@ -1,0 +1,17 @@
+Filename,Avg_CPU_W,Avg_GPU_W,Avg_Total_W,Avg_Energy_J
+gpt4o_bitwise_or_of_even_numbers_in_an_array_20250922_011512,58.700,1.500,60.200,60.200
+gpt35turbo_bitwise_or_of_even_numbers_in_an_array_20250922_011513,117.500,.900,118.400,118.400
+gpt4o_transform_array_by_parity_20250922_012058,72.900,.800,73.700,73.700
+gpt35turbo_transform_array_by_parity_20250922_012059,138.900,5.800,144.700,144.700
+gpt4o_maximum_subarray_with_equal_products_20250922_012255,130.100,14.500,144.500,144.500
+gpt35turbo_maximum_subarray_with_equal_products_20250922_012256,123.200,13.950,137.200,137.200
+gpt4o_count_partitions_with_even_sum_difference_20250922_012200,129.500,13.800,143.200,143.200
+gpt35turbo_count_partitions_with_even_sum_difference_20250922_012203,97.200,13.400,110.600,110.600
+gpt4o_check_divisibility_by_digit_sum_and_product_20250922_011721,98.400,13.950,112.400,112.400
+gpt35turbo_check_divisibility_by_digit_sum_and_product_20250922_011722,191.900,13.350,205.200,205.200
+gpt4o_minimum_deletions_for_at_most_k_distinct_characters_20250922_011836,124.500,13.800,137.800,137.800
+gpt35turbo_minimum_deletions_for_at_most_k_distinct_characters_20250922_011837,103.300,13.700,116.600,116.600
+gpt4o_calculate_score_after_performing_instructions_20250921_235850,100.000,15.400,114.800,114.800
+gpt35turbo_calculate_score_after_performing_instructions_20250921_235851,87.100,7.400,94.400,94.400
+gpt4o_sum_of_largest_prime_substrings_20250921_235535,46.600,1.400,48.000,48.000
+gpt35turbo_sum_of_largest_prime_substrings_20250921_235537,93.400,2.000,95.400,95.400

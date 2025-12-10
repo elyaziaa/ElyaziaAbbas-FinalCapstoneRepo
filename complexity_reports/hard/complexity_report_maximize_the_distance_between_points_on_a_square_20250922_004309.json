@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/maximize_the_distance_between_points_on_a_square/gpt4o/gpt4o_maximize_the_distance_between_points_on_a_square_20250922_004308.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 25,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/maximize_the_distance_between_points_on_a_square/gpt35turbo/gpt35turbo_maximize_the_distance_between_points_on_a_square_20250922_004309.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  }
+}

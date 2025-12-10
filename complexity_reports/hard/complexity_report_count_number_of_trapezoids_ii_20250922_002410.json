@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/count_number_of_trapezoids_ii/gpt4o/gpt4o_count_number_of_trapezoids_ii_20250922_002409.py",
+    "cyclomatic_complexity": {
+      "average": 1.3333333333333333,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 20,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/count_number_of_trapezoids_ii/gpt35turbo/gpt35turbo_count_number_of_trapezoids_ii_20250922_002410.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 4,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

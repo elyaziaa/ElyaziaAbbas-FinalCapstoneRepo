@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/find_closest_person/gpt4o/gpt4o_find_closest_person_20250922_011908.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 10,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/find_closest_person/gpt35turbo/gpt35turbo_find_closest_person_20250922_011909.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 10,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 3
+    }
+  }
+}

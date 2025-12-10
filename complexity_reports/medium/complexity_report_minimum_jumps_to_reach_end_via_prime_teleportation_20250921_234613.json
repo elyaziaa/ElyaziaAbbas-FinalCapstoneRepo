@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/minimum_jumps_to_reach_end_via_prime_teleportation/gpt4o/gpt4o_minimum_jumps_to_reach_end_via_prime_teleportation_20250921_234611.py",
+    "cyclomatic_complexity": {
+      "average": 10.0,
+      "maximum": 20,
+      "total": 20
+    },
+    "lines_of_code": 40,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 19
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/minimum_jumps_to_reach_end_via_prime_teleportation/gpt35turbo/gpt35turbo_minimum_jumps_to_reach_end_via_prime_teleportation_20250921_234613.py",
+    "cyclomatic_complexity": {
+      "average": 10.0,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 9
+    }
+  }
+}

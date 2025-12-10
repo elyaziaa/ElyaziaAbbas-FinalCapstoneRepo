@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/sum_of_largest_prime_substrings/gpt4o/gpt4o_sum_of_largest_prime_substrings_20250921_235535.py",
+    "cyclomatic_complexity": {
+      "average": 5.5,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 10
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/sum_of_largest_prime_substrings/gpt35turbo/gpt35turbo_sum_of_largest_prime_substrings_20250921_235537.py",
+    "cyclomatic_complexity": {
+      "average": 2.25,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 28,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 8
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/minimum_weighted_subgraph_with_the_required_paths_ii/gpt4o/gpt4o_minimum_weighted_subgraph_with_the_required_paths_ii_20250922_003151.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 34,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 9
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/minimum_weighted_subgraph_with_the_required_paths_ii/gpt35turbo/gpt35turbo_minimum_weighted_subgraph_with_the_required_paths_ii_20250922_003153.py",
+    "cyclomatic_complexity": {
+      "average": 2.5,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 39,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 9
+    }
+  }
+}

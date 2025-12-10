@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/hexadecimal_and_hexatrigesimal_conversion/gpt4o/gpt4o_hexadecimal_and_hexatrigesimal_conversion_20250922_011746.py",
+    "cyclomatic_complexity": {
+      "average": 1.5,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 14,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/hexadecimal_and_hexatrigesimal_conversion/gpt35turbo/gpt35turbo_hexadecimal_and_hexatrigesimal_conversion_20250922_011747.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

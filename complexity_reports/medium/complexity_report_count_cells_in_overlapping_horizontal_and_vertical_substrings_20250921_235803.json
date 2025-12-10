@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/count_cells_in_overlapping_horizontal_and_vertical_substrings/gpt4o/gpt4o_count_cells_in_overlapping_horizontal_and_vertical_substrings_20250921_235802.py",
+    "cyclomatic_complexity": {
+      "average": 20.0,
+      "maximum": 20,
+      "total": 20
+    },
+    "lines_of_code": 40,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 19
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/count_cells_in_overlapping_horizontal_and_vertical_substrings/gpt35turbo/gpt35turbo_count_cells_in_overlapping_horizontal_and_vertical_substrings_20250921_235803.py",
+    "cyclomatic_complexity": {
+      "average": 7.0,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 6
+    }
+  }
+}

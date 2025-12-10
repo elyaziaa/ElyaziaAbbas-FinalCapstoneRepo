@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/sum_of_beautiful_subsequences/gpt4o/gpt4o_sum_of_beautiful_subsequences_20250922_002053.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/sum_of_beautiful_subsequences/gpt35turbo/gpt35turbo_sum_of_beautiful_subsequences_20250922_002055.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 5
+    }
+  }
+}

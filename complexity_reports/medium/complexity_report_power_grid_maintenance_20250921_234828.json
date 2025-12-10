@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/power_grid_maintenance/gpt4o/gpt4o_power_grid_maintenance_20250921_234827.py",
+    "cyclomatic_complexity": {
+      "average": 4.666666666666667,
+      "maximum": 14,
+      "total": 14
+    },
+    "lines_of_code": 37,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 13
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/power_grid_maintenance/gpt35turbo/gpt35turbo_power_grid_maintenance_20250921_234828.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 19,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 5
+    }
+  }
+}

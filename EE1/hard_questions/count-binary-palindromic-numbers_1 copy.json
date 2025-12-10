@@ -1,0 +1,98 @@
+{
+  "acceptance_rate": 0.20710998900517164,
+  "category": "Algorithms",
+  "code_snippets": [
+    {
+      "code": "class Solution {\npublic:\n    int countBinaryPalindromes(long long n) {\n        \n    }\n};",
+      "lang": "cpp"
+    },
+    {
+      "code": "class Solution {\n    public int countBinaryPalindromes(long n) {\n        \n    }\n}",
+      "lang": "java"
+    },
+    {
+      "code": "class Solution(object):\n    def countBinaryPalindromes(self, n):\n        \"\"\"\n        :type n: int\n        :rtype: int\n        \"\"\"\n        ",
+      "lang": "python"
+    },
+    {
+      "code": "class Solution:\n    def countBinaryPalindromes(self, n: int) -> int:\n        ",
+      "lang": "python3"
+    },
+    {
+      "code": "int countBinaryPalindromes(long long n) {\n    \n}",
+      "lang": "c"
+    },
+    {
+      "code": "public class Solution {\n    public int CountBinaryPalindromes(long n) {\n        \n    }\n}",
+      "lang": "csharp"
+    },
+    {
+      "code": "/**\n * @param {number} n\n * @return {number}\n */\nvar countBinaryPalindromes = function(n) {\n    \n};",
+      "lang": "javascript"
+    },
+    {
+      "code": "function countBinaryPalindromes(n: number): number {\n    \n};",
+      "lang": "typescript"
+    },
+    {
+      "code": "class Solution {\n\n    /**\n     * @param Integer $n\n     * @return Integer\n     */\n    function countBinaryPalindromes($n) {\n        \n    }\n}",
+      "lang": "php"
+    },
+    {
+      "code": "class Solution {\n    func countBinaryPalindromes(_ n: Int) -> Int {\n        \n    }\n}",
+      "lang": "swift"
+    },
+    {
+      "code": "class Solution {\n    fun countBinaryPalindromes(n: Long): Int {\n        \n    }\n}",
+      "lang": "kotlin"
+    },
+    {
+      "code": "class Solution {\n  int countBinaryPalindromes(int n) {\n    \n  }\n}",
+      "lang": "dart"
+    },
+    {
+      "code": "func countBinaryPalindromes(n int64) int {\n    \n}",
+      "lang": "golang"
+    },
+    {
+      "code": "# @param {Integer} n\n# @return {Integer}\ndef count_binary_palindromes(n)\n    \nend",
+      "lang": "ruby"
+    },
+    {
+      "code": "object Solution {\n    def countBinaryPalindromes(n: Long): Int = {\n        \n    }\n}",
+      "lang": "scala"
+    },
+    {
+      "code": "impl Solution {\n    pub fn count_binary_palindromes(n: i64) -> i32 {\n        \n    }\n}",
+      "lang": "rust"
+    },
+    {
+      "code": "(define/contract (count-binary-palindromes n)\n  (-> exact-integer? exact-integer?)\n  )",
+      "lang": "racket"
+    },
+    {
+      "code": "-spec count_binary_palindromes(N :: integer()) -> integer().\ncount_binary_palindromes(N) ->\n  .",
+      "lang": "erlang"
+    },
+    {
+      "code": "defmodule Solution do\n  @spec count_binary_palindromes(n :: integer) :: integer\n  def count_binary_palindromes(n) do\n    \n  end\nend",
+      "lang": "elixir"
+    }
+  ],
+  "content": "<p>You are given a <strong>non-negative</strong> integer <code>n</code>.</p>\n\n<p>A <strong>non-negative</strong> integer is called <strong>binary-palindromic</strong> if its binary representation (written without leading zeros) reads the same forward and backward.</p>\n\n<p>Return the number of integers <code><font face=\"monospace\">k</font></code> such that <code>0 &lt;= k &lt;= n</code> and the binary representation of <code><font face=\"monospace\">k</font></code> is a palindrome.</p>\n\n<p><strong>Note:</strong> The number 0 is considered binary-palindromic, and its representation is <code>&quot;0&quot;</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 9</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">6</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>The integers <code>k</code> in the range <code>[0, 9]</code> whose binary representations are palindromes are:</p>\n\n<ul>\n\t<li><code>0 &rarr; &quot;0&quot;</code></li>\n\t<li><code>1 &rarr; &quot;1&quot;</code></li>\n\t<li><code>3 &rarr; &quot;11&quot;</code></li>\n\t<li><code>5 &rarr; &quot;101&quot;</code></li>\n\t<li><code>7 &rarr; &quot;111&quot;</code></li>\n\t<li><code>9 &rarr; &quot;1001&quot;</code></li>\n</ul>\n\n<p>All other values in <code>[0, 9]</code> have non-palindromic binary forms. Therefore, the count is 6.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 0</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">1</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since <code>&quot;0&quot;</code> is a palindrome, the count is 1.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>0 &lt;= n &lt;= 10<sup>15</sup></code></li>\n</ul>\n",
+  "created_at_approx": "2025-09-07 00:00:00",
+  "difficulty": "Hard",
+  "dislikes": 3,
+  "example_test_cases": "9\n0",
+  "frontend_id": "3677",
+  "id": "4023",
+  "is_paid_only": false,
+  "likes": 54,
+  "title": "Count Binary Palindromic Numbers",
+  "title_slug": "count-binary-palindromic-numbers",
+  "topic_tags": [],
+  "total_accepted": 5086,
+  "total_submissions": 24557,
+  "url": "https://leetcode.com/problems/count-binary-palindromic-numbers/",
+  "python3_code": "class Solution:\n    def countBinaryPalindromes(self, n: int):"
+}

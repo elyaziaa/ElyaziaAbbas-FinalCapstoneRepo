@@ -1,0 +1,123 @@
+### Energy-Efficient Code Optimization Task (GPT3.5 version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/medium/sum_of_largest_prime_substrings copy/gpt35turbo/gpt35turbo_sum_of_largest_prime_substrings_20250921_235537.py`
+
+Your task:
+- Make the code as **energy efficient as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def sumOfLargestPrimes(self, s: str):
+        def is_prime(num):
+            if num < 2:
+                return False
+            for i in range(2, int(num ** 0.5) + 1):
+                if num % i == 0:
+                    return False
+            return True
+        
+        def get_substrings(s):
+            substrings = set()
+            for i in range(len(s)):
+                for j in range(i+1, len(s)+1):
+                    substrings.add(int(s[i:j]))
+            return substrings
+        
+        def get_primes(substrings):
+            primes = set()
+            for num in substrings:
+                if is_prime(num):
+                    primes.add(num)
+            return primes
+        
+        s_substrings = get_substrings(s)
+        s_primes = get_primes(s_substrings)
+        
+        sorted_primes = sorted(s_primes, reverse=True)
+        
+        if len(sorted_primes) >= 3:
+            return sum(sorted_primes[:3])
+        else:
+            return sum(sorted_primes)
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Sum of Largest Prime Substrings**
+
+Given a string `s`, find the sum of the **3 largest unique prime numbers** that can be formed using any of its **substrings**.
+
+Return the **sum** of the three largest unique prime numbers that can be formed. If fewer than three exist, return the sum of **all** available primes. If no prime numbers can be formed, return 0.
+
+**Note:** Each prime number should be counted only **once**, even if it appears in **multiple** substrings. Additionally, when converting a substring to an integer, any leading zeros are ignored.
+
+**Example 1:**
+
+**Input:** s = "12234"
+
+**Output:** 1469
+
+**Explanation:**
+
+* The unique prime numbers formed from the substrings of `"12234"` are 2, 3, 23, 223, and 1223.
+* The 3 largest primes are 1223, 223, and 23. Their sum is 1469.
+
+**Example 2:**
+
+**Input:** s = "111"
+
+**Output:** 11
+
+**Explanation:**
+
+* The unique prime number formed from the substrings of `"111"` is 11.
+* Since there is only one prime number, the sum is 11.
+
+**Constraints:**
+
+* `1 ≤ s.length ≤ 10`
+* `s` consists of only digits.
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def sumOfLargestPrimes(self, s):
+        """
+        :type s: str
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

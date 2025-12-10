@@ -1,0 +1,10 @@
+Difficulty: hard
+Average Execution Time: 0 sec
+Average CPU Power: 0 W
+Average Energy Consumption: 0 J
+Average Thermal Pressure: Nominal
+
+Individual Runtimes: []
+Individual CPU Power: []
+Individual Energy (J): []
+Thermal Pressure per Run: []

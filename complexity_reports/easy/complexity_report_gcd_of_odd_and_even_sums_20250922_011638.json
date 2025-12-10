@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/gcd_of_odd_and_even_sums/gpt4o/gpt4o_gcd_of_odd_and_even_sums_20250922_011637.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 2,
+      "total": 2
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 1
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/gcd_of_odd_and_even_sums/gpt35turbo/gpt35turbo_gcd_of_odd_and_even_sums_20250922_011638.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 2,
+      "total": 2
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 1
+    }
+  }
+}

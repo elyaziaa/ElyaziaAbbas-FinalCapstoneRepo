@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/smallest_substring_with_identical_characters_i/gpt4o/gpt4o_smallest_substring_with_identical_characters_i_20250922_004936.py",
+    "cyclomatic_complexity": {
+      "average": 2.5,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/smallest_substring_with_identical_characters_i/gpt35turbo/gpt35turbo_smallest_substring_with_identical_characters_i_20250922_004936.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

@@ -1,0 +1,126 @@
+### Energy-Efficient Code Optimization Task (GPT3.5 version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/maximum_subarray_with_equal_products copy/gpt35turbo/gpt35turbo_maximum_subarray_with_equal_products_20250922_012256.py`
+
+Your task:
+- Make the code as **energy efficient as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def maxLength(self, nums):
+        def gcd(a, b):
+            while b:
+                a, b = b, a % b
+            return a
+        
+        def lcm(a, b):
+            return a * b // gcd(a, b)
+        
+        def is_product_equivalent(arr):
+            product = 1
+            for num in arr:
+                product *= num
+            gcd_val = arr[0]
+            lcm_val = arr[0]
+            for num in arr[1:]:
+                gcd_val = gcd(gcd_val, num)
+                lcm_val = lcm(lcm_val, num)
+            return product == gcd_val * lcm_val
+        
+        max_length = 0
+        for i in range(len(nums)):
+            for j in range(i, len(nums)):
+                if is_product_equivalent(nums[i:j+1]):
+                    max_length = max(max_length, j - i + 1)
+        
+        return max_length
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Maximum Subarray With Equal Products**
+
+You are given an array of **positive** integers `nums`.
+
+An array `arr` is called **product equivalent** if `prod(arr) == lcm(arr) * gcd(arr)`, where:
+
+* `prod(arr)` is the product of all elements of `arr`.
+* `gcd(arr)` is the GCD of all elements of `arr`.
+* `lcm(arr)` is the LCM of all elements of `arr`.
+
+Return the length of the **longest** **product equivalent** subarray of `nums`.
+
+**Example 1:**
+
+**Input:** nums = [1,2,1,2,1,1,1]
+
+**Output:** 5
+
+**Explanation:**
+
+The longest product equivalent subarray is `[1, 2, 1, 1, 1]`, where `prod([1, 2, 1, 1, 1]) = 2`, `gcd([1, 2, 1, 1, 1]) = 1`, and `lcm([1, 2, 1, 1, 1]) = 2`.
+
+**Example 2:**
+
+**Input:** nums = [2,3,4,5,6]
+
+**Output:** 3
+
+**Explanation:**
+
+The longest product equivalent subarray is `[3, 4, 5].`
+
+**Example 3:**
+
+**Input:** nums = [1,2,3,1,4,5,1]
+
+**Output:** 5
+
+**Constraints:**
+
+* `2 ≤ nums.length ≤ 100`
+* `1 ≤ nums[i] ≤ 10`
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def maxLength(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

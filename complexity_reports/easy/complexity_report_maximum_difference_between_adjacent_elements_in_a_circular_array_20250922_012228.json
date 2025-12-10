@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/maximum_difference_between_adjacent_elements_in_a_circular_array/gpt4o/gpt4o_maximum_difference_between_adjacent_elements_in_a_circular_array_20250922_012227.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 9,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/maximum_difference_between_adjacent_elements_in_a_circular_array/gpt35turbo/gpt35turbo_maximum_difference_between_adjacent_elements_in_a_circular_array_20250922_012228.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 2,
+      "total": 2
+    },
+    "lines_of_code": 8,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 1
+    }
+  }
+}

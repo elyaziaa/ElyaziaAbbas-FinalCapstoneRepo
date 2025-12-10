@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/check_if_two_chessboard_squares_have_the_same_color/gpt4o/gpt4o_check_if_two_chessboard_squares_have_the_same_color_20250922_012730.py",
+    "cyclomatic_complexity": {
+      "average": 0.5,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 8,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 0
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/check_if_two_chessboard_squares_have_the_same_color/gpt35turbo/gpt35turbo_check_if_two_chessboard_squares_have_the_same_color_20250922_012732.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 7,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

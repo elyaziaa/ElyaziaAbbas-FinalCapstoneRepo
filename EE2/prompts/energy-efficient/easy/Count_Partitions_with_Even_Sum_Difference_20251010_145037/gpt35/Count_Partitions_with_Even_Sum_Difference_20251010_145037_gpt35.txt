@@ -1,0 +1,115 @@
+### Energy-Efficient Code Optimization Task (GPT3.5 version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/count_partitions_with_even_sum_difference copy/gpt35turbo/gpt35turbo_count_partitions_with_even_sum_difference_20250922_012203.py`
+
+Your task:
+- Make the code as **energy efficient as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def countPartitions(self, nums):
+        count = 0
+        for i in range(len(nums) - 1):
+            left_sum = sum(nums[:i+1])
+            right_sum = sum(nums[i+1:])
+            if (left_sum - right_sum) % 2 == 0:
+                count += 1
+        return count
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Count Partitions with Even Sum Difference**
+
+You are given an integer array `nums` of length `n`.
+
+A **partition** is defined as an index `i` where `0 ≤ i < n - 1`, splitting the array into two **non-empty** subarrays such that:
+
+* Left subarray contains indices `[0, i]`.
+* Right subarray contains indices `[i + 1, n - 1]`.
+
+Return the number of **partitions** where the **difference** between the **sum** of the left and right subarrays is **even**.
+
+**Example 1:**
+
+**Input:** nums = [10,10,3,7,6]
+
+**Output:** 4
+
+**Explanation:**
+
+The 4 partitions are:
+
+* `[10]`, `[10, 3, 7, 6]` with a sum difference of `10 - 26 = -16`, which is even.
+* `[10, 10]`, `[3, 7, 6]` with a sum difference of `20 - 16 = 4`, which is even.
+* `[10, 10, 3]`, `[7, 6]` with a sum difference of `23 - 13 = 10`, which is even.
+* `[10, 10, 3, 7]`, `[6]` with a sum difference of `30 - 6 = 24`, which is even.
+
+**Example 2:**
+
+**Input:** nums = [1,2,2]
+
+**Output:** 0
+
+**Explanation:**
+
+No partition results in an even sum difference.
+
+**Example 3:**
+
+**Input:** nums = [2,4,6,8]
+
+**Output:** 3
+
+**Explanation:**
+
+All partitions result in an even sum difference.
+
+**Constraints:**
+
+* `2 ≤ n == nums.length ≤ 100`
+* `1 ≤ nums[i] ≤ 100`
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def countPartitions(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

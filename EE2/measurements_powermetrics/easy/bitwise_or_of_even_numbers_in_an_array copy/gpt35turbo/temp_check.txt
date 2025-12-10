@@ -1,0 +1,95 @@
+Machine model: Mac14,2
+OS version: 24B91
+Boot arguments: 
+Boot time: Thu Sep 25 09:02:39 2025
+
+
+
+*** Sampled system activity (Tue Oct 21 14:16:22 2025 +0400) (101.11ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:22 2025 +0400) (101.15ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.24ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.21ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.21ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.22ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.23ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.17ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.17ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal
+
+
+*** Sampled system activity (Tue Oct 21 14:16:23 2025 +0400) (101.21ms elapsed) ***
+
+
+
+**** Thermal pressure ****
+
+Current pressure level: Nominal

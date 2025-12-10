@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/maximize_active_section_with_trade_i/gpt4o/gpt4o_maximize_active_section_with_trade_i_20250922_000106.py",
+    "cyclomatic_complexity": {
+      "average": 11.0,
+      "maximum": 11,
+      "total": 11
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 10
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/maximize_active_section_with_trade_i/gpt35turbo/gpt35turbo_maximize_active_section_with_trade_i_20250922_000108.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 14,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

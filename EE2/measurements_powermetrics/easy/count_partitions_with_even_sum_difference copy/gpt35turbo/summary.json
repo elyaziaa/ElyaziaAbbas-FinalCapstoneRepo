@@ -1,0 +1,11 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/count_partitions_with_even_sum_difference copy/gpt35turbo/gpt35turbo_count_partitions_with_even_sum_difference_20250922_012203.py",
+  "difficulty": "easy",
+  "problem": "count_partitions_with_even_sum_difference copy",
+  "model": "gpt35turbo",
+  "method": "countPartitions",
+  "params": [
+    "nums"
+  ],
+  "timestamp": "2025-10-21T15:13:20.611024"
+}

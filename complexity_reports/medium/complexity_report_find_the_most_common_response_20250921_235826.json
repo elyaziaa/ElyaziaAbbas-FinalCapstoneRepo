@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/find_the_most_common_response/gpt4o/gpt4o_find_the_most_common_response_20250921_235825.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/find_the_most_common_response/gpt35turbo/gpt35turbo_find_the_most_common_response_20250921_235826.py",
+    "cyclomatic_complexity": {
+      "average": 8.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 16,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 7
+    }
+  }
+}

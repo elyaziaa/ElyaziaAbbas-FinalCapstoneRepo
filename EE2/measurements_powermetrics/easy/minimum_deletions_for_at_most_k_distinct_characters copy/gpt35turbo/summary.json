@@ -1,0 +1,12 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/minimum_deletions_for_at_most_k_distinct_characters copy/gpt35turbo/gpt35turbo_minimum_deletions_for_at_most_k_distinct_characters_20250922_011837.py",
+  "difficulty": "easy",
+  "problem": "minimum_deletions_for_at_most_k_distinct_characters copy",
+  "model": "gpt35turbo",
+  "method": "minDeletion",
+  "params": [
+    "s",
+    "k"
+  ],
+  "timestamp": "2025-10-21T15:19:22.146864"
+}

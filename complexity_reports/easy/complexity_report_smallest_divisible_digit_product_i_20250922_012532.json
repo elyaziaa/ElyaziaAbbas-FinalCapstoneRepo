@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/smallest_divisible_digit_product_i/gpt4o/gpt4o_smallest_divisible_digit_product_i_20250922_012531.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/smallest_divisible_digit_product_i/gpt35turbo/gpt35turbo_smallest_divisible_digit_product_i_20250922_012532.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 3
+    }
+  }
+}

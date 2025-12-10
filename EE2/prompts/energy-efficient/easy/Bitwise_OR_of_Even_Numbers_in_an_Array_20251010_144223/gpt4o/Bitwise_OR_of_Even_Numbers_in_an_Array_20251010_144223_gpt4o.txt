@@ -1,0 +1,105 @@
+### Energy-Efficient Code Optimization Task (GPT4O version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/bitwise_or_of_even_numbers_in_an_array copy/gpt4o/gpt4o_bitwise_or_of_even_numbers_in_an_array_20250922_011512.py`
+
+Your task:
+- Make the code as ** as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def evenNumberBitwiseORs(self, nums):
+        result = 0
+        for num in nums:
+            if num % 2 == 0:
+                result |= num
+        return result
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Bitwise OR of Even Numbers in an Array**
+
+You are given an integer array `nums`.
+
+Return the bitwise **OR** of all **even** numbers in the array.
+
+If there are no even numbers in `nums`, return 0.
+
+**Example 1:**
+
+**Input:** nums = [1,2,3,4,5,6]
+
+**Output:** 6
+
+**Explanation:**
+
+The even numbers are 2, 4, and 6. Their bitwise OR equals 6.
+
+**Example 2:**
+
+**Input:** nums = [7,9,11]
+
+**Output:** 0
+
+**Explanation:**
+
+There are no even numbers, so the result is 0.
+
+**Example 3:**
+
+**Input:** nums = [1,8,16]
+
+**Output:** 24
+
+**Explanation:**
+
+The even numbers are 8 and 16. Their bitwise OR equals 24.
+
+**Constraints:**
+
+* `1 ≤ nums.length ≤ 100`
+* `1 ≤ nums[i] ≤ 100`
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def evenNumberBitwiseORs(self, nums):
+        """
+        :type nums: List[int]
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/find_special_substring_of_length_k/gpt4o/gpt4o_find_special_substring_of_length_k_20250922_012124.py",
+    "cyclomatic_complexity": {
+      "average": 8.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 8,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/find_special_substring_of_length_k/gpt35turbo/gpt35turbo_find_special_substring_of_length_k_20250922_012125.py",
+    "cyclomatic_complexity": {
+      "average": 7.0,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 6,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 6
+    }
+  }
+}

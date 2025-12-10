@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/find_minimum_log_transportation_cost/gpt4o/gpt4o_find_minimum_log_transportation_cost_20250922_011820.py",
+    "cyclomatic_complexity": {
+      "average": 4.5,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/find_minimum_log_transportation_cost/gpt35turbo/gpt35turbo_find_minimum_log_transportation_cost_20250922_011821.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 10,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  }
+}

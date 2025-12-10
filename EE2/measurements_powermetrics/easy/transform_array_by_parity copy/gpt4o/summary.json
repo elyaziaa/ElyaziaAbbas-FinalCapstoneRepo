@@ -1,0 +1,11 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/transform_array_by_parity copy/gpt4o/gpt4o_transform_array_by_parity_20250922_012058.py",
+  "difficulty": "easy",
+  "problem": "transform_array_by_parity copy",
+  "model": "gpt4o",
+  "method": "transformArray",
+  "params": [
+    "nums"
+  ],
+  "timestamp": "2025-10-21T14:18:09.133193"
+}

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/threshold_majority_queries/gpt4o/gpt4o_threshold_majority_queries_20250922_002324.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 20,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/threshold_majority_queries/gpt35turbo/gpt35turbo_threshold_majority_queries_20250922_002325.py",
+    "cyclomatic_complexity": {
+      "average": 9.0,
+      "maximum": 9,
+      "total": 9
+    },
+    "lines_of_code": 22,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 8
+    }
+  }
+}

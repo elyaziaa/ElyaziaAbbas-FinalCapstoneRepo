@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt35turbo_minimum_deletions_for_at_most_k_distinct_characters_20250922_011837.py
+Generated: 2025-10-21T15:19:22.146213
+
+Simple → Time=1e-06s | Power=0W | Energy=0.0J
+Medium → Time=1e-06s | Power=0W | Energy=0.0J
+Hard → Time=0.025821s | Power=0W | Energy=0.0J
+
+Overall Mean Energy: 0.0 J
+✅ All difficulty summaries aggregated successfully.

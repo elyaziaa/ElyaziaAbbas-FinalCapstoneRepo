@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/find_sum_of_array_product_of_magical_sequences/gpt4o/gpt4o_find_sum_of_array_product_of_magical_sequences_20250922_003315.py",
+    "cyclomatic_complexity": {
+      "average": 2.5,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 16,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/find_sum_of_array_product_of_magical_sequences/gpt35turbo/gpt35turbo_find_sum_of_array_product_of_magical_sequences_20250922_003316.py",
+    "cyclomatic_complexity": {
+      "average": 1.5,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 5
+    }
+  }
+}

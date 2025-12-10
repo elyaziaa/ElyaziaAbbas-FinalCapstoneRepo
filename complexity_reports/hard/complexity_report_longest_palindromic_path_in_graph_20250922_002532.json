@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/longest_palindromic_path_in_graph/gpt4o/gpt4o_longest_palindromic_path_in_graph_20250922_002531.py",
+    "cyclomatic_complexity": {
+      "average": 2.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 5
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/longest_palindromic_path_in_graph/gpt35turbo/gpt35turbo_longest_palindromic_path_in_graph_20250922_002532.py",
+    "cyclomatic_complexity": {
+      "average": 1.0,
+      "maximum": 1,
+      "total": 1
+    },
+    "lines_of_code": 3,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 0
+    }
+  }
+}

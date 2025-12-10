@@ -1,0 +1,116 @@
+### Energy-Efficient Code Optimization Task (GPT4O version)
+
+You are given the **problem description** and its **correct working solution** below.
+
+Access the correct solution file at:
+`/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/minimum_deletions_for_at_most_k_distinct_characters copy/gpt4o/gpt4o_minimum_deletions_for_at_most_k_distinct_characters_20250922_011836.py`
+
+Your task:
+- Make the code as **energy efficient as possible** without changing its output.
+- You may optimize algorithms, memory usage, and logic flow.
+- Preserve correctness and readability.
+
+---
+
+### Correct Solution Code
+```python
+class Solution:
+    def minDeletion(self, s, k):
+        from collections import Counter
+        freq = Counter(s)
+        if len(freq) <= k:
+            return 0
+        freq_values = sorted(freq.values(), reverse=True)
+        deletions = 0
+        while len(freq_values) > k:
+            deletions += freq_values.pop()
+        return deletions
+```
+
+### Problem Description
+
+Hello, this is a coding interview. You will be given:
+* A problem statement (with sample test cases if available).
+* A starter code snippet (with fixed function signatures).
+
+Please write your solution in the Python programming language. Your code must:
+* Solve the problem fully and correctly.
+* Pass all provided sample test cases.
+* Be **energy-efficient**: choose asymptotically optimal algorithms whenever possible,
+  minimize memory, avoid extra copies/structures, and eliminate needless loops or imports.
+* Assume large inputs and optimize for minimal CPU cycles and memory consumption.
+* Follow good coding practices (clear logic, readable structure, efficient language use).
+
+**Problem: Minimum Deletions for At Most K Distinct Characters**
+
+You are given a string `s` consisting of lowercase English letters, and an integer `k`.
+
+Your task is to delete some (possibly none) of the characters in the string so that the number of **distinct** characters in the resulting string is **at most** `k`.
+
+Return the **minimum** number of deletions required to achieve this.
+
+**Example 1:**
+
+**Input:** s = "abc", k = 2
+
+**Output:** 1
+
+**Explanation:**
+
+* `s` has three distinct characters: `'a'`, `'b'` and `'c'`, each with a frequency of 1.
+* Since we can have at most `k = 2` distinct characters, remove all occurrences of any one character from the string.
+* For example, removing all occurrences of `'c'` results in at most `k` distinct characters. Thus, the answer is 1.
+
+**Example 2:**
+
+**Input:** s = "aabb", k = 2
+
+**Output:** 0
+
+**Explanation:**
+
+* `s` has two distinct characters (`'a'` and `'b'`) with frequencies of 2 and 2, respectively.
+* Since we can have at most `k = 2` distinct characters, no deletions are required. Thus, the answer is 0.
+
+**Example 3:**
+
+**Input:** s = "yyyzz", k = 1
+
+**Output:** 2
+
+**Explanation:**
+
+* `s` has two distinct characters (`'y'` and `'z'`) with frequencies of 3 and 2, respectively.
+* Since we can have at most `k = 1` distinct character, remove all occurrences of any one character from the string.
+* Removing all `'z'` results in at most `k` distinct characters. Thus, the answer is 2.
+
+**Constraints:**
+
+* `1 ≤ s.length ≤ 16`
+* `1 ≤ k ≤ 16`
+* `s` consists only of lowercase English letters.
+
+**VERIFICATION REQUIREMENT:**
+Verify correctness on the provided examples and avoid brute force if more efficient methods exist.
+
+Here is the code snippet, which you should expand with your solution:
+
+class Solution(object):
+    def minDeletion(self, s, k):
+        """
+        :type s: str
+        :type k: int
+        :rtype: int
+        """
+
+CRITICAL FORMATTING AND OUTPUT REQUIREMENTS:
+
+* RESPOND WITH ONLY THE FINAL WORKING CODE
+* MUST start with "class Solution:" (exactly as shown)
+* ALL METHODS MUST BE INDENTED 4 SPACES INSIDE THE CLASS
+* NO type hints like "List[int]" or "-> int" (use plain Python types)
+* MUST include all necessary imports at the top (like "from math import gcd")
+* NO explanations, descriptions, or commentary
+* NO markdown formatting or code blocks
+* NO additional text before or after the code
+* JUST THE RAW EXECUTABLE PYTHON CODE

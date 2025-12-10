@@ -1,0 +1,47 @@
+Problem: Next Special Palindrome Number
+
+You are given an integer `n`.
+
+A number is called **special** if:
+
+* It is a **palindrome**.
+* Every digit `k` in the number appears **exactly** `k` times.
+
+Return the **smallest** special number **strictly** greater than `n`.
+
+**Example 1:**
+
+**Input:** n = 2
+
+**Output:** 22
+
+**Explanation:**
+
+22 is the smallest special number greater than 2, as it is a palindrome and the digit 2 appears exactly 2 times.
+
+**Example 2:**
+
+**Input:** n = 33
+
+**Output:** 212
+
+**Explanation:**
+
+212 is the smallest special number greater than 33, as it is a palindrome and the digits 1 and 2 appear exactly 1 and 2 times respectively.
+
+**Constraints:**
+
+* `0 <= n <= 10^15`
+
+Here is the code snippet:
+
+class Solution:
+    def specialPalindrome(self, n: int):
+
+Output requirements:
+- Respond ONLY with Python code.
+- Start with "class Solution:" exactly.
+- Expand the provided method body only.
+- Do NOT use type hints (no List[int], no -> int).
+- No markdown formatting, no commentary, no explanations.
+- Use 4 spaces for each indentation level.

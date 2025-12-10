@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt35turbo_check_divisibility_by_digit_sum_and_product_20250922_011722.py
+Generated: 2025-10-21T15:15:41.855270
+
+Simple → Time=0.041423s | Power=0W | Energy=0.0J
+Medium → Time=0.039491s | Power=0W | Energy=0.0J
+Hard → Time=0.040077s | Power=0W | Energy=0.0J
+
+Overall Mean Energy: 0.0 J
+✅ All difficulty summaries aggregated successfully.

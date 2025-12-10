@@ -1,0 +1,98 @@
+{
+  "acceptance_rate": 0.6387652877011875,
+  "category": "Algorithms",
+  "code_snippets": [
+    {
+      "code": "class Solution {\npublic:\n    bool checkDivisibility(int n) {\n        \n    }\n};",
+      "lang": "cpp"
+    },
+    {
+      "code": "class Solution {\n    public boolean checkDivisibility(int n) {\n        \n    }\n}",
+      "lang": "java"
+    },
+    {
+      "code": "class Solution(object):\n    def checkDivisibility(self, n):\n        \"\"\"\n        :type n: int\n        :rtype: bool\n        \"\"\"\n        ",
+      "lang": "python"
+    },
+    {
+      "code": "class Solution:\n    def checkDivisibility(self, n: int) -> bool:\n        ",
+      "lang": "python3"
+    },
+    {
+      "code": "bool checkDivisibility(int n) {\n    \n}",
+      "lang": "c"
+    },
+    {
+      "code": "public class Solution {\n    public bool CheckDivisibility(int n) {\n        \n    }\n}",
+      "lang": "csharp"
+    },
+    {
+      "code": "/**\n * @param {number} n\n * @return {boolean}\n */\nvar checkDivisibility = function(n) {\n    \n};",
+      "lang": "javascript"
+    },
+    {
+      "code": "function checkDivisibility(n: number): boolean {\n    \n};",
+      "lang": "typescript"
+    },
+    {
+      "code": "class Solution {\n\n    /**\n     * @param Integer $n\n     * @return Boolean\n     */\n    function checkDivisibility($n) {\n        \n    }\n}",
+      "lang": "php"
+    },
+    {
+      "code": "class Solution {\n    func checkDivisibility(_ n: Int) -> Bool {\n        \n    }\n}",
+      "lang": "swift"
+    },
+    {
+      "code": "class Solution {\n    fun checkDivisibility(n: Int): Boolean {\n        \n    }\n}",
+      "lang": "kotlin"
+    },
+    {
+      "code": "class Solution {\n  bool checkDivisibility(int n) {\n    \n  }\n}",
+      "lang": "dart"
+    },
+    {
+      "code": "func checkDivisibility(n int) bool {\n    \n}",
+      "lang": "golang"
+    },
+    {
+      "code": "# @param {Integer} n\n# @return {Boolean}\ndef check_divisibility(n)\n    \nend",
+      "lang": "ruby"
+    },
+    {
+      "code": "object Solution {\n    def checkDivisibility(n: Int): Boolean = {\n        \n    }\n}",
+      "lang": "scala"
+    },
+    {
+      "code": "impl Solution {\n    pub fn check_divisibility(n: i32) -> bool {\n        \n    }\n}",
+      "lang": "rust"
+    },
+    {
+      "code": "(define/contract (check-divisibility n)\n  (-> exact-integer? boolean?)\n  )",
+      "lang": "racket"
+    },
+    {
+      "code": "-spec check_divisibility(N :: integer()) -> boolean().\ncheck_divisibility(N) ->\n  .",
+      "lang": "erlang"
+    },
+    {
+      "code": "defmodule Solution do\n  @spec check_divisibility(n :: integer) :: boolean\n  def check_divisibility(n) do\n    \n  end\nend",
+      "lang": "elixir"
+    }
+  ],
+  "content": "<p>You are given a positive integer <code>n</code>. Determine whether <code>n</code> is divisible by the <strong>sum </strong>of the following two values:</p>\n\n<ul>\n\t<li>\n\t<p>The <strong>digit sum</strong> of <code>n</code> (the sum of its digits).</p>\n\t</li>\n\t<li>\n\t<p>The <strong>digit</strong> <strong>product</strong> of <code>n</code> (the product of its digits).</p>\n\t</li>\n</ul>\n\n<p>Return <code>true</code> if <code>n</code> is divisible by this sum; otherwise, return <code>false</code>.</p>\n\n<p>&nbsp;</p>\n<p><strong class=\"example\">Example 1:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 99</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">true</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since 99 is divisible by the sum (9 + 9 = 18) plus product (9 * 9 = 81) of its digits (total 99), the output is true.</p>\n</div>\n\n<p><strong class=\"example\">Example 2:</strong></p>\n\n<div class=\"example-block\">\n<p><strong>Input:</strong> <span class=\"example-io\">n = 23</span></p>\n\n<p><strong>Output:</strong> <span class=\"example-io\">false</span></p>\n\n<p><strong>Explanation:</strong></p>\n\n<p>Since 23 is not divisible by the sum (2 + 3 = 5) plus product (2 * 3 = 6) of its digits (total 11), the output is false.</p>\n</div>\n\n<p>&nbsp;</p>\n<p><strong>Constraints:</strong></p>\n\n<ul>\n\t<li><code>1 &lt;= n &lt;= 10<sup>6</sup></code></li>\n</ul>\n",
+  "created_at_approx": "2025-07-20 00:00:00",
+  "difficulty": "Easy",
+  "dislikes": 0,
+  "example_test_cases": "99\n23",
+  "frontend_id": "3622",
+  "id": "3918",
+  "is_paid_only": false,
+  "likes": 4,
+  "title": "Check Divisibility by Digit Sum and Product",
+  "title_slug": "check-divisibility-by-digit-sum-and-product",
+  "topic_tags": [],
+  "total_accepted": 25122,
+  "total_submissions": 39329,
+  "url": "https://leetcode.com/problems/check-divisibility-by-digit-sum-and-product/",
+  "python3_code": "class Solution:\n    def checkDivisibility(self, n: int):"
+}

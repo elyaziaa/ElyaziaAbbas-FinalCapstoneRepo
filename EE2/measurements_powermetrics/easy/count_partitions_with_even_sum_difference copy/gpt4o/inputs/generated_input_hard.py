@@ -1,0 +1,1 @@
+nums = [1] * 1000  # A list of 1000 ones

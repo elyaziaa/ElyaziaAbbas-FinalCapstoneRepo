@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/find_x_value_of_array_ii/gpt4o/gpt4o_find_x_value_of_array_ii_20250922_003448.py",
+    "cyclomatic_complexity": {
+      "average": 1.6666666666666667,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 4
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/find_x_value_of_array_ii/gpt35turbo/gpt35turbo_find_x_value_of_array_ii_20250922_003449.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

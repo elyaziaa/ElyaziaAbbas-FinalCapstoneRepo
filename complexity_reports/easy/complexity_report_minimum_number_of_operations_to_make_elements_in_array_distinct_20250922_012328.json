@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/easy/minimum_number_of_operations_to_make_elements_in_array_distinct/gpt4o/gpt4o_minimum_number_of_operations_to_make_elements_in_array_distinct_20250922_012327.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 13,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/easy/minimum_number_of_operations_to_make_elements_in_array_distinct/gpt35turbo/gpt35turbo_minimum_number_of_operations_to_make_elements_in_array_distinct_20250922_012328.py",
+    "cyclomatic_complexity": {
+      "average": 3.0,
+      "maximum": 3,
+      "total": 3
+    },
+    "lines_of_code": 11,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 2
+    }
+  }
+}

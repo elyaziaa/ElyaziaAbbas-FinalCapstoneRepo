@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/maximize_count_of_distinct_primes_after_split/gpt4o/gpt4o_maximize_count_of_distinct_primes_after_split_20250922_003005.py",
+    "cyclomatic_complexity": {
+      "average": 2.6666666666666665,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 22,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/maximize_count_of_distinct_primes_after_split/gpt35turbo/gpt35turbo_maximize_count_of_distinct_primes_after_split_20250922_003007.py",
+    "cyclomatic_complexity": {
+      "average": 2.6666666666666665,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 26,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 7
+    }
+  }
+}

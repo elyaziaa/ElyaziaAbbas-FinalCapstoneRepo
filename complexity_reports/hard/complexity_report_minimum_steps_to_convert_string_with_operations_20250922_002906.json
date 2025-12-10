@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/minimum_steps_to_convert_string_with_operations/gpt4o/gpt4o_minimum_steps_to_convert_string_with_operations_20250922_002905.py",
+    "cyclomatic_complexity": {
+      "average": 6.0,
+      "maximum": 6,
+      "total": 6
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 5
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/minimum_steps_to_convert_string_with_operations/gpt35turbo/gpt35turbo_minimum_steps_to_convert_string_with_operations_20250922_002906.py",
+    "cyclomatic_complexity": {
+      "average": 8.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 15,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 7
+    }
+  }
+}

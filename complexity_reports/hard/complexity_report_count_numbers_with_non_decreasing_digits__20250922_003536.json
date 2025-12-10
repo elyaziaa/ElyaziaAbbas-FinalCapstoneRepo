@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/count_numbers_with_non_decreasing_digits_/gpt4o/gpt4o_count_numbers_with_non_decreasing_digits__20250922_003535.py",
+    "cyclomatic_complexity": {
+      "average": 3.25,
+      "maximum": 13,
+      "total": 13
+    },
+    "lines_of_code": 43,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 4,
+      "decision_points": 12
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/count_numbers_with_non_decreasing_digits_/gpt35turbo/gpt35turbo_count_numbers_with_non_decreasing_digits__20250922_003536.py",
+    "cyclomatic_complexity": {
+      "average": 2.5,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 17,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 4
+    }
+  }
+}

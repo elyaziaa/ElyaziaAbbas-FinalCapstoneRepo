@@ -1,0 +1,9 @@
+🔹 Combined Report for gpt4o_maximum_subarray_with_equal_products_20250922_012255.py
+Generated: 2025-10-21T14:54:47.157306
+
+Simple → Time=6e-06s | Power=0.588W | Energy=4e-06J
+Medium → Time=3.1e-05s | Power=0.379W | Energy=1.2e-05J
+Hard → Time=0s | Power=0W | Energy=0J
+
+Overall Mean Energy: 5e-06 J
+✅ All difficulty summaries aggregated successfully.

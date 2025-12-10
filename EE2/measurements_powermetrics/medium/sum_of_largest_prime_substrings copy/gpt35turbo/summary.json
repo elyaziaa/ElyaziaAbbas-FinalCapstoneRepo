@@ -1,0 +1,11 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/medium/sum_of_largest_prime_substrings copy/gpt35turbo/gpt35turbo_sum_of_largest_prime_substrings_20250921_235537.py",
+  "difficulty": "medium",
+  "problem": "sum_of_largest_prime_substrings copy",
+  "model": "gpt35turbo",
+  "method": "sumOfLargestPrimes",
+  "params": [
+    "s"
+  ],
+  "timestamp": "2025-10-21T15:52:25.734768"
+}

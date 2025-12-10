@@ -1,0 +1,1 @@
+nums = [i for i in range(0, 100000, 2)]  # Even numbers from 0 to 99998

@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/maximum_good_subtree_score/gpt4o/gpt4o_maximum_good_subtree_score_20250922_002953.py",
+    "cyclomatic_complexity": {
+      "average": 1.3333333333333333,
+      "maximum": 4,
+      "total": 4
+    },
+    "lines_of_code": 23,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 3,
+      "decision_points": 3
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/maximum_good_subtree_score/gpt35turbo/gpt35turbo_maximum_good_subtree_score_20250922_002955.py",
+    "cyclomatic_complexity": {
+      "average": 3.5,
+      "maximum": 7,
+      "total": 7
+    },
+    "lines_of_code": 21,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 6
+    }
+  }
+}

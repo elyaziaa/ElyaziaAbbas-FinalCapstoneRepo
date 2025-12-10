@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/hard/merge_operations_for_minimum_travel_time/gpt4o/gpt4o_merge_operations_for_minimum_travel_time_20250922_003341.py",
+    "cyclomatic_complexity": {
+      "average": 10.0,
+      "maximum": 10,
+      "total": 10
+    },
+    "lines_of_code": 29,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 9
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/hard/merge_operations_for_minimum_travel_time/gpt35turbo/gpt35turbo_merge_operations_for_minimum_travel_time_20250922_003342.py",
+    "cyclomatic_complexity": {
+      "average": 5.0,
+      "maximum": 5,
+      "total": 5
+    },
+    "lines_of_code": 18,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 4
+    }
+  }
+}

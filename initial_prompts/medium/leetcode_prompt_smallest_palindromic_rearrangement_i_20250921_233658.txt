@@ -1,0 +1,54 @@
+Problem: Smallest Palindromic Rearrangement I
+
+You are given a **palindromic** string `s`.
+
+Return the **lexicographically smallest** palindromic permutation of `s`.
+
+**Example 1:**
+
+**Input:** s = "z"
+
+**Output:** "z"
+
+**Explanation:**
+
+A string of only one character is already the lexicographically smallest palindrome.
+
+**Example 2:**
+
+**Input:** s = "babab"
+
+**Output:** "abbba"
+
+**Explanation:**
+
+Rearranging `"babab"` → `"abbba"` gives the smallest lexicographic palindrome.
+
+**Example 3:**
+
+**Input:** s = "daccad"
+
+**Output:** "acddca"
+
+**Explanation:**
+
+Rearranging `"daccad"` → `"acddca"` gives the smallest lexicographic palindrome.
+
+**Constraints:**
+
+* `1 <= s.length <= 10^5`
+* `s` consists of lowercase English letters.
+* `s` is guaranteed to be palindromic.
+
+Here is the code snippet:
+
+class Solution:
+    def smallestPalindrome(self, s: str):
+
+Output requirements:
+- Respond ONLY with Python code.
+- Start with "class Solution:" exactly.
+- Expand the provided method body only.
+- Do NOT use type hints (no List[int], no -> int).
+- No markdown formatting, no commentary, no explanations.
+- Use 4 spaces for each indentation level.

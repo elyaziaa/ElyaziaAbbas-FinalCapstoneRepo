@@ -1,0 +1,11 @@
+{
+  "file": "/Users/admin/Desktop/Elyazia/testing/EE2/Correct_Solutions/easy/check_divisibility_by_digit_sum_and_product copy/gpt4o/gpt4o_check_divisibility_by_digit_sum_and_product_20250922_011721.py",
+  "difficulty": "easy",
+  "problem": "check_divisibility_by_digit_sum_and_product copy",
+  "model": "gpt4o",
+  "method": "checkDivisibility",
+  "params": [
+    "n"
+  ],
+  "timestamp": "2025-10-21T15:14:31.049321"
+}

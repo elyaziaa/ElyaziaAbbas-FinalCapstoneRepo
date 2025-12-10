@@ -1,0 +1,10 @@
+Difficulty: hard
+Average Execution Time: 0.000592 sec
+Average CPU Power: 0.35 W
+Average Energy Consumption: 0.000207 J
+Average Thermal Pressure: Unknown
+
+Individual Runtimes: [0.0005906556249829009, 0.0005909433349734172, 0.0005905527051072568, 0.0005919499997980893, 0.0005898347898619249, 0.0006015385448699817, 0.0005912916647503152, 0.0005901100003393367, 0.000591616875026375, 0.0005920458352193236]
+Individual CPU Power: [0.349, 0.313, 0.363, 0.349, 0.325, 0.349, 0.386, 0.392, 0.301, 0.375]
+Individual Energy (J): [0.000206, 0.000185, 0.000214, 0.000207, 0.000192, 0.00021, 0.000228, 0.000231, 0.000178, 0.000222]
+Thermal Pressure per Run: ['Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown', 'Unknown']

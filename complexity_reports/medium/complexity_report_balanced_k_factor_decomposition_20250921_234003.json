@@ -1,0 +1,30 @@
+{
+  "gpt-4o": {
+    "filename": "solutions/medium/balanced_k_factor_decomposition/gpt4o/gpt4o_balanced_k_factor_decomposition_20250921_233959.py",
+    "cyclomatic_complexity": {
+      "average": 4.0,
+      "maximum": 8,
+      "total": 8
+    },
+    "lines_of_code": 24,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 2,
+      "decision_points": 7
+    }
+  },
+  "gpt-3.5-turbo": {
+    "filename": "solutions/medium/balanced_k_factor_decomposition/gpt35turbo/gpt35turbo_balanced_k_factor_decomposition_20250921_234003.py",
+    "cyclomatic_complexity": {
+      "average": 21.0,
+      "maximum": 21,
+      "total": 21
+    },
+    "lines_of_code": 31,
+    "full_metrics": {
+      "manual_calculation": true,
+      "functions_found": 1,
+      "decision_points": 20
+    }
+  }
+}
